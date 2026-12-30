@@ -1,4 +1,6 @@
-# OptiLens
+# OptiLens 0.2.1
+
+Bản mới có giao diện tối mặc định cho lần đầu sử dụng, bộ lọc tệp từ 100 MiB và tính năng chặn xóa khi có tệp đã chọn bị ẩn bởi bộ lọc.
 
 **Clean smarter. Run smoother.** Theo dõi thiết bị, tìm tệp lớn và kiểm tra tệp trùng trên Windows và Android. Không yêu cầu tài khoản.
 
