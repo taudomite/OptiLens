@@ -2,7 +2,7 @@
 
 **Clean smarter. Run smoother.** Theo dõi thiết bị, tìm tệp lớn và kiểm tra tệp trùng trên Windows và Android. Không yêu cầu tài khoản.
 
-[**Tải phiên bản mới nhất**](https://github.com/taudomite/OptiLens/releases/latest) · [Hướng dẫn sử dụng](./OptiLens-Guide-VI.pdf) · [Ảnh chụp chức năng](./OptiLens-Screens-VI.pdf)
+[Xem video 7 bước](https://github.com/taudomite/OptiLens/releases/latest/download/OptiLens-Tour.mp4) · [**Tải phiên bản mới nhất**](https://github.com/taudomite/OptiLens/releases/latest) · [Hướng dẫn sử dụng](./OptiLens-Guide-VI.pdf) · [Ảnh chụp chức năng](./OptiLens-Screens-VI.pdf)
 
 ![Giao diện OptiLens](./home.png)
 
